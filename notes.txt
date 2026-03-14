@@ -1,0 +1,11 @@
+GIT VERSION CONTROL EXPERIMENT
+
+Git is used to track changes in source code.
+
+Steps performed:
+1. Created Git repository
+2. Added project files
+3. Committed files
+4. Created branches
+5. Merged branches
+6. Pushed code to GitHub
